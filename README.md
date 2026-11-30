@@ -25,6 +25,14 @@ Please test your changes locally before pushing.
 
 See lab manual for instructions on how to add yourself to the website!
 
+Using Claude
+============
+
+`.claude/skills/update-lab-website/SKILL.md` describes how to add papers and
+update members. Claude Code loads it automatically in this repo; to use it in
+Claude chat or Cowork, zip the `update-lab-website` folder and upload it under
+Settings → Capabilities → Skills on claude.ai.
+
 Publications
 ============
 
