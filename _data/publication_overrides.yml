@@ -1,8 +1,7 @@
 # Manual curation for the publication list. The fetch script reads this file
-# and never writes to it, so anything you put here survives the monthly refresh.
+# and never writes to it, so anything you put here survives every refresh.
 #
 # After editing, regenerate the list:  python scripts/fetch_publications.py
-# (or run the "Refresh publications" workflow from the Actions tab).
 
 # Papers to leave off the list. The search is on Aashish's full name, so papers
 # by other A. Mangliks don't come up; this is for duplicates and the like.

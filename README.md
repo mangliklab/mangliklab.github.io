@@ -28,18 +28,18 @@ See lab manual for instructions on how to add yourself to the website!
 Using Claude
 ============
 
-`.claude/skills/update-lab-website/SKILL.md` describes how to add papers and
-update members. Claude Code loads it automatically in this repo; to use it in
-Claude chat or Cowork, zip the `update-lab-website` folder and upload it under
-Settings → Capabilities → Skills on claude.ai.
+The easiest way to update the site is to ask Claude: see
+[WEBSITE-GUIDE.md](WEBSITE-GUIDE.md). The instructions Claude follows are in
+`.claude/skills/update-lab-website/SKILL.md`, and Claude Code loads them
+automatically in this repo.
 
 Publications
 ============
 
 The Publications page is built from `_data/publications.json`, which is generated
-from PubMed, with preprints also from Europe PMC; don't edit it by hand. On the 1st of each month a GitHub Action opens
-a pull request with any new papers. Merge it to publish them. To update sooner,
-open the Actions tab and run "Refresh publications".
+from PubMed, with preprints also from Europe PMC; don't edit it by hand. It isn't
+updated automatically: run `python scripts/fetch_publications.py` (needs PyYAML)
+when new papers come out, or ask Claude to add a paper.
 
 Curation lives in `_data/publication_overrides.yml`: leave papers off, add ones the
 search misses, list extra spellings of lab members' names, and adjust per-paper

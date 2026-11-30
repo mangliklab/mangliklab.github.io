@@ -2,8 +2,8 @@
 """
 Pull the lab's publications from PubMed and write _data/publications.json.
 
-Run locally with:      python scripts/fetch_publications.py
-Runs automatically:    monthly, via .github/workflows/publications.yml
+Run from the repo root when new papers come out:
+    python scripts/fetch_publications.py
 
 PubMed only carries some preprints, so preprints also come from Europe PMC.
 Papers listed by DOI in the overrides (e.g. just published, not yet on PubMed)

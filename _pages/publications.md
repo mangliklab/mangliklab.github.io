@@ -4,8 +4,8 @@ title: "Publications"
 ---
 
 {% comment %}
-  _data/publications.json is generated from PubMed by scripts/fetch_publications.py
-  (monthly, via a pull request). Don't edit it by hand: curate in
+  _data/publications.json is generated from PubMed by scripts/fetch_publications.py,
+  run by hand when new papers come out. Don't edit it by hand: curate in
   _data/publication_overrides.yml instead.
 {% endcomment %}
 {% assign by_year = site.data.publications | group_by: "year" %}

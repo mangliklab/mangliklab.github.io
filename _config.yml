@@ -36,6 +36,8 @@ include:
 # are repeated here.
 exclude:
   - scripts
+  - CLAUDE.md
+  - WEBSITE-GUIDE.md
   - Gemfile
   - Gemfile.lock
   - node_modules
