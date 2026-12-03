@@ -17,7 +17,10 @@
 #  member:   true
 #  current:  true
 #  email:    first.last@ucsf.edu
-#  twitter:  ExampleHandle
+#  twitter:  ExampleHandle #no @
+#  bluesky:  name.bsky.social #Bluesky handle, no @
+#  orcid:    https://orcid.org/0000-0000-0000-0000
+#  gscholar: https://scholar.google.com/citations?user=...
 #  website:  https://example.com/
 #  linkedin: https://www.linkedin.com/in/... #name on the members page links here
 
@@ -30,6 +33,8 @@ manglik-aashish:
   current:  true
   email:    aashish.manglik@ucsf.edu
   twitter:  AashishManglik
+  bluesky:  amanglik.bsky.social
+  orcid:    https://orcid.org/0000-0002-7173-3741
   gscholar: https://scholar.google.com/citations?user=AnxQpE0AAAAJ&hl=en
   linkedin: https://www.linkedin.com/in/aashish-manglik/
 
@@ -64,7 +69,7 @@ dai-yile:
   current:  true
   start:    2024
   email:    Yile.Dai@ucsf.edu
-  ORCID:   
+  orcid:   
   gscholar:   https://scholar.google.com/citations?user=_qv2I64AAAAJ&hl=en 
   twitter:   
   linkedin: https://www.linkedin.com/in/yile-dai-0a7174167/
@@ -100,8 +105,9 @@ howard-matthew:
   email:    matthew.howard@ucsf.edu 
   website:   https://matthewkhoward.com 
   twitter:   matthewkhoward 
+  bluesky:   matthewkhoward.bsky.social
   gscholar:  https://scholar.google.com/citations?user=bOu5znYAAAAJ&hl=en
-  ORCID:   https://orcid.org/0000-0002-2128-2065
+  orcid:   https://orcid.org/0000-0002-2128-2065
   linkedin: https://www.linkedin.com/in/matthewkarlhoward/
 
 kim-joe:
@@ -113,7 +119,7 @@ kim-joe:
   current:  true
   start:    2024
   email:    Joseph.Kim3@ucsf.edu
-  ORCID:   
+  orcid:   
   gscholar: 
   twitter: 
   linkedin: https://www.linkedin.com/in/josephyoojongkim/
@@ -127,7 +133,7 @@ llinas-claudia:
   current:  true
   start:    2024
   email:    Claudia.LlinasdelTorrentMasachs@ucsf.edu
-  ORCID:   
+  orcid:   
   gscholar: 
   twitter: 
   linkedin: https://www.linkedin.com/in/cl%C3%A0udia-llin%C3%A0s-del-torrent-07a32917b/
@@ -157,7 +163,7 @@ mehrotra-eshan:
   website:  
   twitter:  
   gscholar: 
-  ORCID:   
+  orcid:   
   linkedin: https://www.linkedin.com/in/eshan-mehrotra-3078b6134/
 
 okamoto-hiroyuki:
@@ -169,7 +175,7 @@ okamoto-hiroyuki:
   current:  true
   start:    2024
   email:    Hiroyuki.Okamoto@ucsf.edu
-  ORCID:   https://orcid.org/0000-0002-4655-2498
+  orcid:   https://orcid.org/0000-0002-4655-2498
   gscholar:   https://scholar.google.com/citations?user=we46sy0AAAAJ&hl=en&oi=ao 
   twitter:   hhokamoto_en
   linkedin: https://www.linkedin.com/in/hiroyuki-okamoto-678649100/

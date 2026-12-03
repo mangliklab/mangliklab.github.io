@@ -44,8 +44,6 @@ layout: single
 {% capture links %}
 {%- if member.email %} · Email: <a href="mailto:{{ member.email }}">{{ member.email }}</a>{% endif -%}
 {%- if member.website %} · <a href="{{ member.website }}">Personal website</a>{% endif -%}
-{%- if member.twitter %} · Twitter: <a href="https://twitter.com/{{ member.twitter }}">@{{ member.twitter }}</a>{% endif -%}
-{%- if member.gscholar %} · <a href="{{ member.gscholar }}">Google Scholar</a>{% endif -%}
 {% endcapture %}
 {% assign links = links | strip | remove_first: "· " %}
 {% if links != "" %}<p>{{ links }}</p>{% endif %}

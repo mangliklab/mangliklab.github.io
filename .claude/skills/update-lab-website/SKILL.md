@@ -1,6 +1,6 @@
 ---
 name: update-lab-website
-description: Update the Manglik Lab website (mangliklab.com, GitHub repo mangliklab/mangliklab.github.io). Use when asked to add a new paper or preprint (a DOI, bioRxiv, journal, or PubMed link), refresh the publication list, add, edit, or remove a lab member (someone joined or left the lab, a new photo, bio, email, LinkedIn, or Google Scholar link), or check that this computer is set up to update the website.
+description: Update the Manglik Lab website (mangliklab.com, GitHub repo mangliklab/mangliklab.github.io). Use when asked to add a new paper or preprint (a DOI, bioRxiv, journal, or PubMed link), refresh the publication list, add, edit, or remove a lab member (someone joined or left the lab, a new photo, bio, email, or a LinkedIn, Google Scholar, ORCID, X/Twitter, or Bluesky link), or check that this computer is set up to update the website.
 ---
 
 # Updating the Manglik Lab website
@@ -131,9 +131,14 @@ lastname-firstname:
   email:    first.last@ucsf.edu
   gscholar: https://scholar.google.com/citations?user=...
   website:  https://example.com/
-  twitter:  handle
+  twitter:  handle                     # no @
+  bluesky:  name.bsky.social             # no @
+  orcid:    https://orcid.org/0000-0000-0000-0000
   linkedin: https://www.linkedin.com/in/...   # their name links here
 ```
+
+LinkedIn, Google Scholar, ORCID, X/Twitter, and Bluesky show as icons next to the
+person's name; email and website show as text under their role.
 
 - **Grouping is automatic from `bio`:** text containing "Postdoc" goes under
   Postdocs, "Graduate student" under Graduate students, everything else under
@@ -149,7 +154,7 @@ lastname-firstname:
   `sips -s format jpeg -Z 500 "<photo>" --out assets/images/lastname-firstname.jpg`
   If it's far from square, tell them it may look cropped oddly. Without a photo,
   use `/assets/images/gpcr.png` (the receptor placeholder).
-- **Don't guess** emails, Scholar or LinkedIn links, years, or bios. Ask for anything you
+- **Don't guess** emails, profile links or handles, years, or bios. Ask for anything you
   don't have, or leave the field out.
 - **Someone leaving:** set `current: false`, add `end: <year>` and
   `next: <where they went>`, and move the entry to the top of the section under

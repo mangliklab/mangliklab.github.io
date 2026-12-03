@@ -1,10 +1,23 @@
 {%- comment -%}
-  A member's name, linked to their LinkedIn profile when they have one.
+  A member's name, linked to LinkedIn when they have it, followed by an icon
+  for each profile they list: linkedin (URL), gscholar (URL), twitter (handle),
+  bluesky (handle, e.g. name.bsky.social), orcid (URL or bare ID). Must render
+  on one line: it's used
+  inside a Markdown heading.
   Usage: {% include member-name.html person=member %}
 {%- endcomment -%}
 {%- assign p = include.person -%}
 {%- if p.linkedin -%}
-<a class="member-name" href="{{ p.linkedin }}" title="{{ p.name }} on LinkedIn">{{ p.name }}<i class="fab fa-linkedin member-name__icon" aria-hidden="true"></i></a>
+<a class="member-name" href="{{ p.linkedin }}">{{ p.name }}</a>
 {%- else -%}
 {{ p.name }}
+{%- endif -%}
+{%- if p.linkedin or p.gscholar or p.orcid or p.twitter or p.bluesky -%}
+<span class="member-icons">
+{%- if p.linkedin -%}<a href="{{ p.linkedin }}" title="LinkedIn" aria-label="{{ p.name }} on LinkedIn"><i class="fab fa-linkedin member-icon member-icon--linkedin" aria-hidden="true"></i></a>{%- endif -%}
+{%- if p.gscholar -%}<a href="{{ p.gscholar }}" title="Google Scholar" aria-label="{{ p.name }} on Google Scholar"><i class="fab fa-google-scholar member-icon member-icon--scholar" aria-hidden="true"></i></a>{%- endif -%}
+{%- if p.orcid -%}{%- assign orcid_url = p.orcid -%}{%- unless orcid_url contains "orcid.org" -%}{%- assign orcid_url = "https://orcid.org/" | append: p.orcid -%}{%- endunless -%}<a href="{{ orcid_url }}" title="ORCID" aria-label="{{ p.name }} on ORCID"><i class="fab fa-orcid member-icon member-icon--orcid" aria-hidden="true"></i></a>{%- endif -%}
+{%- if p.twitter -%}<a href="https://x.com/{{ p.twitter }}" title="X (Twitter): @{{ p.twitter }}" aria-label="{{ p.name }} on X (Twitter)"><i class="fab fa-x-twitter member-icon member-icon--x" aria-hidden="true"></i></a>{%- endif -%}
+{%- if p.bluesky -%}<a href="https://bsky.app/profile/{{ p.bluesky }}" title="Bluesky: @{{ p.bluesky }}" aria-label="{{ p.name }} on Bluesky"><i class="fab fa-bluesky member-icon member-icon--bluesky" aria-hidden="true"></i></a>{%- endif -%}
+</span>
 {%- endif -%}
