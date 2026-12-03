@@ -31,7 +31,7 @@ layout: single
 
 {% if member_group == group %}
 
-## {{ member.name }}
+## {% include member-name.html person=member %}
 
 {% if member.avatar %}
 ![Photograph of {{member.name}}]({{member.avatar}}){:style="float: left; object-fit: contain; object-position: left top; width: 30%; max-height: 12em; margin: 0 1.5em 1em 0;"}
@@ -79,7 +79,7 @@ layout: single
 {% if member.member %}
 {% unless member.current %}
 
-### {{ member.name }}
+### {% include member-name.html person=member %}
 
 {% if member.bio %}
 **{{ member.bio }}**{% if member.start %} ({{ member.start }}{% if member.end %}&ndash;{{ member.end }}{% endif %}){% elsif member.end %} (until {{ member.end }}){% endif %}{% if member.next %}<br>Next: {{ member.next }}{% endif %}

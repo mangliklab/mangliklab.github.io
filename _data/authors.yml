@@ -19,6 +19,7 @@
 #  email:    first.last@ucsf.edu
 #  twitter:  ExampleHandle
 #  website:  https://example.com/
+#  linkedin: https://www.linkedin.com/in/... #name on the members page links here
 
 manglik-aashish:
   name:     Aashish Manglik
@@ -30,6 +31,7 @@ manglik-aashish:
   email:    aashish.manglik@ucsf.edu
   twitter:  AashishManglik
   gscholar: https://scholar.google.com/citations?user=AnxQpE0AAAAJ&hl=en
+  linkedin: https://www.linkedin.com/in/aashish-manglik/
 
 srinivasan-karthik:
   name:     Karthik Srinivasan
@@ -41,6 +43,7 @@ srinivasan-karthik:
   start:    2023
   email:    karthik.srinivasan@ucsf.edu
   gscholar: https://scholar.google.com/citations?user=mvMcJSoAAAAJ&hl=en
+  linkedin: https://www.linkedin.com/in/karthik-srinivasan-87016174/
 
 wang-huixia:
   name:     Huixia Wang
@@ -64,6 +67,7 @@ dai-yile:
   ORCID:   
   gscholar:   https://scholar.google.com/citations?user=_qv2I64AAAAJ&hl=en 
   twitter:   
+  linkedin: https://www.linkedin.com/in/yile-dai-0a7174167/
 
 harrison-simone:
   name:     Simone Harrison
@@ -98,6 +102,7 @@ howard-matthew:
   twitter:   matthewkhoward 
   gscholar:  https://scholar.google.com/citations?user=bOu5znYAAAAJ&hl=en
   ORCID:   https://orcid.org/0000-0002-2128-2065
+  linkedin: https://www.linkedin.com/in/matthewkarlhoward/
 
 kim-joe:
   name:     Joseph Kim 
@@ -111,6 +116,7 @@ kim-joe:
   ORCID:   
   gscholar: 
   twitter: 
+  linkedin: https://www.linkedin.com/in/josephyoojongkim/
 
 llinas-claudia:
   name:     Claudia Llinas del Torrent
@@ -124,6 +130,7 @@ llinas-claudia:
   ORCID:   
   gscholar: 
   twitter: 
+  linkedin: https://www.linkedin.com/in/cl%C3%A0udia-llin%C3%A0s-del-torrent-07a32917b/
 
 santiago-luis:
   name:     Luis Santiago
@@ -136,6 +143,7 @@ santiago-luis:
   email:    luis.santiago@ucsf.edu
   twitter:  
   website:
+  linkedin: https://www.linkedin.com/in/luis-jaimes-santiago-b36816182/
 
 mehrotra-eshan: 
   name:     Eshan Mehrotra
@@ -150,6 +158,7 @@ mehrotra-eshan:
   twitter:  
   gscholar: 
   ORCID:   
+  linkedin: https://www.linkedin.com/in/eshan-mehrotra-3078b6134/
 
 okamoto-hiroyuki:
   name:     Hiroyuki Okamoto
@@ -163,6 +172,7 @@ okamoto-hiroyuki:
   ORCID:   https://orcid.org/0000-0002-4655-2498
   gscholar:   https://scholar.google.com/citations?user=we46sy0AAAAJ&hl=en&oi=ao 
   twitter:   hhokamoto_en
+  linkedin: https://www.linkedin.com/in/hiroyuki-okamoto-678649100/
 
 velilla-josé:
   name:     José Velilla
@@ -184,6 +194,7 @@ whiteman-sara:
   start:    2026
   email:    Sara.Whiteman@ucsf.edu
   gscholar: https://scholar.google.com/citations?hl=en&user=UimgjKkAAAAJ
+  linkedin: https://www.linkedin.com/in/sarawhiteman/
 
 ## Former members
 
@@ -198,6 +209,7 @@ stevens-jakki:
   end:      2026
   next:     Lab operations at a startup
   email:    jacqueline.stevens@ucsf.edu
+  linkedin: https://www.linkedin.com/in/jacqueline-j-stevens/
 
 billesboelle-christian:
   name:     Christian Billesbølle
@@ -210,6 +222,7 @@ billesboelle-christian:
   end:      2025
   next:     Principal Scientist at Zealand Pharma
   email:    christianbache.billesboelle@ucsf.edu
+  linkedin: https://www.linkedin.com/in/christianbillesboelle/
 
 wan-yue:
   name:     Yue Wan
@@ -222,11 +235,13 @@ wan-yue:
   end:      2025
   email:    yue.wan@ucsf.edu
   next:     R&D at Twist
+  linkedin: https://www.linkedin.com/in/yue-wan-93473a1b9/
 
 li-linus:
   name:     Linus Li
   member:   true
   current:  false
+  linkedin: https://www.linkedin.com/in/linus-li-767505183/
 
 webb-chase:
   name:     Chase Webb
@@ -238,6 +253,7 @@ webb-chase:
   end:      2023
   email:    chase.webb@ucsf.edu
   next:     Postdoc Javitch lab
+  linkedin: https://www.linkedin.com/in/chase-webb-21562b124/
 
 hoppe-nick:
   name:     Nick Hoppe
@@ -249,6 +265,7 @@ hoppe-nick:
   end:      2023
   email:    nick.hoppe@ucsf.edu
   next:     Consultant at McKinsey 
+  linkedin: https://www.linkedin.com/in/nicholashoppe/
 
 faust-bryan:
   name:     Bryan Faust
@@ -260,6 +277,7 @@ faust-bryan:
   end:      2022
   email:    bryan.faust@ucsf.edu
   next:     Deal analyst at A16Z
+  linkedin: https://www.linkedin.com/in/bryanfaust/
 
 barsirhyne-benjamin:
   name:     Benjamin Barsi-Rhyne
@@ -271,6 +289,7 @@ barsirhyne-benjamin:
   end:      2022
   email:    ben.barsirhyne@gmail.com
   next:     Scientist at Vicinitas Therapeutics
+  linkedin: https://www.linkedin.com/in/benjamin-barsi-rhyne-phd-517ab4134/
 
 harris-julian:
   name:     Julian Harris
@@ -307,6 +326,7 @@ deshpande-ishan:
   end:      2022
   email:    ishan.deshpande@ucsf.edu
   next:     Principal scientist at Genentech
+  linkedin: https://www.linkedin.com/in/ishandeshpande/
 
 obgonna-dora:
   name:     Dora Obgonna
