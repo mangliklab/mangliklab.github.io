@@ -1,0 +1,96 @@
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var links = [
+    ["Aashish Manglik", "/team/aashish-manglik/"],
+    ["Lab Members", "/team/lab-members/"],
+    ["Alumni", "/team/alumni/"],
+    ["Join Us", "/team/join-us/"]
+  ];
+
+  var teamLinks = Array.prototype.filter.call(
+    document.querySelectorAll(".masthead a"),
+    function (a) {
+      return a.textContent.replace(/\s+/g, " ").trim().indexOf("Team") === 0 &&
+        (a.getAttribute("href") || "").indexOf("/team/") !== -1;
+    }
+  );
+
+  teamLinks.forEach(function (teamLink) {
+    var item = teamLink.closest("li") || teamLink.parentElement;
+    if (!item || item.dataset.teamDropdownReady) return;
+    item.dataset.teamDropdownReady = "true";
+
+    teamLink.textContent = "Team ▾";
+    teamLink.setAttribute("aria-haspopup", "true");
+    teamLink.setAttribute("aria-expanded", "false");
+
+    var menu = document.createElement("ul");
+    menu.className = "team-dropdown-fixed";
+    menu.style.cssText = [
+      "position:fixed",
+      "z-index:9999",
+      "display:none",
+      "list-style:none",
+      "margin:0",
+      "padding:0.45em 0",
+      "min-width:230px",
+      "background:#ffffff",
+      "border:1px solid #d7edf0",
+      "border-radius:0 0 10px 10px",
+      "box-shadow:0 14px 30px rgba(18,48,71,0.18)",
+      "font-size:0.9em"
+    ].join(";");
+
+    links.forEach(function (link) {
+      var li = document.createElement("li");
+      li.style.margin = "0";
+      var a = document.createElement("a");
+      a.href = link[1];
+      a.textContent = link[0];
+      a.style.cssText = "display:block;padding:0.55em 1em;color:#123047;text-decoration:none;white-space:nowrap;";
+      a.addEventListener("mouseenter", function () {
+        a.style.background = "#eef6f8";
+        a.style.color = "#007a87";
+      });
+      a.addEventListener("mouseleave", function () {
+        a.style.background = "";
+        a.style.color = "#123047";
+      });
+      li.appendChild(a);
+      menu.appendChild(li);
+    });
+    document.body.appendChild(menu);
+
+    var hideTimer = null;
+    function show() {
+      window.clearTimeout(hideTimer);
+      var rect = teamLink.getBoundingClientRect();
+      menu.style.left = Math.max(8, Math.min(rect.left, window.innerWidth - 246)) + "px";
+      menu.style.top = rect.bottom + "px";
+      menu.style.display = "block";
+      teamLink.setAttribute("aria-expanded", "true");
+    }
+    function hideSoon() {
+      hideTimer = window.setTimeout(function () {
+        menu.style.display = "none";
+        teamLink.setAttribute("aria-expanded", "false");
+      }, 180);
+    }
+
+    item.addEventListener("mouseenter", show);
+    item.addEventListener("mouseleave", hideSoon);
+    menu.addEventListener("mouseenter", show);
+    menu.addEventListener("mouseleave", hideSoon);
+    teamLink.addEventListener("focus", show);
+    teamLink.addEventListener("click", function (event) {
+      event.preventDefault();
+      if (menu.style.display === "block") {
+        menu.style.display = "none";
+        teamLink.setAttribute("aria-expanded", "false");
+      } else {
+        show();
+      }
+    });
+  });
+});
+</script>
