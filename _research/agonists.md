@@ -1,5 +1,5 @@
 ---
-name: μ opioid receptor agonists
+name: μ-Opioid Receptor Agonists
 index: 4
 image: /assets/images/opioid.png
 image_alt: Opioid receptor with agonist

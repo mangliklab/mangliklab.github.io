@@ -201,3 +201,223 @@ $max-width: 100%;
   padding: 0 0 0 1em;
   position: static;
 }
+
+/* ============================================================
+   Manglik Lab site style (final, consolidated 2026-12-15)
+   Edit values here; each style is defined once.
+   ============================================================ */
+
+/* Page titles */
+.page__title,
+.page__title a {
+  color: #052049;
+}
+
+/* Site colors: Classic UCSF (white, navy, gold accents) */
+body {
+  background-color: #fff;
+  color: #243447;
+}
+.greedy-nav {
+  background-color: #fff;
+}
+.greedy-nav a {
+  color: #052049;
+}
+.greedy-nav a:hover {
+  color: #8a6d14;
+}
+.greedy-nav .visible-links a:before {
+  background: #c9a227;
+}
+.page__content h1,
+.page__content h2,
+.page__content h3,
+.page__content h4,
+.page__content h5,
+.page__content h6 {
+  color: #052049;
+}
+.page__content a {
+  color: #18427a;
+}
+.page__content a:hover {
+  color: #8a6d14;
+}
+.btn,
+.btn--primary {
+  background-color: #052049;
+  color: #fff;
+}
+.btn:hover,
+.btn--primary:hover {
+  background-color: #18427a;
+  color: #fff;
+}
+.page__footer {
+  background-color: #f4f6fa;
+  color: #52627a;
+}
+.page__footer a {
+  color: #18427a;
+}
+.page__footer a:hover {
+  color: #8a6d14;
+}
+hr {
+  border-top-color: #d9e2ef;
+}
+blockquote {
+  border-left-color: #c9a227;
+  color: #3c4656;
+}
+::selection {
+  background: #f3d27a;
+  color: #052049;
+}
+
+/* Header: two lines, Helvetica, pale line, round logo */
+.masthead {
+  background-color: #fff;
+  border-bottom: 1px solid #d9e2ef;
+}
+.site-title,
+.site-title:visited {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #052049;
+}
+.site-subtitle {
+  display: block;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8a6d14;
+  margin-top: 0.15em;
+}
+.site-logo img {
+  max-height: 5rem;
+  width: auto;
+}
+
+/* Publications page */
+.pub-intro {
+  color: #52627a;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 0.84em;
+}
+.pub-intro a { color: #18427a; }
+.pub-intro a:hover { color: #8a6d14; }
+
+/* Year jump-links: one line, hover grows and turns gold.
+   Change font-size here to make the years bigger or smaller. */
+.pub-years {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 1em;
+  white-space: nowrap;
+  background: #ffffff;
+  border-bottom: 1px solid #b9cfe8;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 0.9em;
+  padding: 0.7em 0.2em;
+  scrollbar-width: thin;
+}
+.pub-years a {
+  display: inline-block;
+  color: #052049;
+  font-family: Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  background: transparent;
+  padding: 0;
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+.pub-years a:hover,
+.pub-years a:focus {
+  color: #c9a227;
+  transform: scale(1.25);
+}
+
+/* Year headings */
+.pub-year {
+  color: #052049;
+  font-family: Helvetica, Arial, sans-serif;
+  border-bottom: 1px solid #b9cfe8;
+  padding-bottom: 0.25em;
+  margin-top: 1.6em;
+}
+
+/* One publication entry:
+   line 1 title, line 2 authors, line 3 journal, line 4 links */
+.pub {
+  background: #ffffff;
+  border: none;
+  border-bottom: 1px solid #eef2f8;
+  padding: 1em 0;
+  font-size: 0.84em;
+}
+.page__content a.pub__title,
+a.pub__title {
+  color: #052049;
+  font-family: Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 1.12em;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.page__content a.pub__title:hover,
+a.pub__title:hover { color: #8a6d14; }
+.pub__authors {
+  color: #052049;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 0.82em;
+  line-height: 1.5;
+  margin-top: 0.35em;
+}
+.pub__authors strong {
+  color: #052049;
+  font-weight: 700;
+}
+.pub__meta {
+  color: #052049;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 0.82em;
+  margin-top: 0.3em;
+}
+.pub__journal,
+.pub__journal a {
+  color: #052049;
+  font-style: italic;
+  font-family: Verdana, Geneva, sans-serif;
+}
+.pub__links {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 0.82em;
+  margin-top: 0.25em;
+}
+.pub__links a {
+  color: #18427a;
+  margin-right: 0.8em;
+}
+.pub__links a:hover { color: #8a6d14; }
+.pub__pdbs {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 0.92em;
+  margin-top: 0.45em;
+}
+.pub__pdb-label {
+  color: #052049;
+  font-weight: 700;
+}
+.pub__pdbs a {
+  color: #18427a;
+  margin-left: 0.4em;
+  text-decoration: underline;
+}
+.pub__pdbs a:hover { color: #8a6d14; }

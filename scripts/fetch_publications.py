@@ -121,7 +121,7 @@ def fetch_preprints():
             "erratum": False,
             "pmid": rec["id"],
             "source_pmid": rec.get("pmid", ""),
-            "title": re.sub(r"<[^>]+>", "", rec.get("title", "")).strip().rstrip("."),
+            "title": sentence_case(re.sub(r"<[^>]+>", "", rec.get("title", "")).strip().rstrip(".")),
             "authors": authors,
             "full_names": full_names,
             "journal": rec.get("bookOrReportDetails", {}).get("publisher", "Preprint"),
@@ -155,7 +155,7 @@ def fetch_by_doi(doi):
     return {
         "erratum": False,
         "pmid": f"doi:{doi}",
-        "title": re.sub(r"<[^>]+>", "", (rec.get("title") or [""])[0]).strip().rstrip("."),
+        "title": sentence_case(re.sub(r"<[^>]+>", "", (rec.get("title") or [""])[0]).strip().rstrip(".")),
         "authors": authors,
         "full_names": full_names,
         "journal": journal,
@@ -237,7 +237,7 @@ def parse(article):
     return {
         "erratum": "published erratum" in ptypes,
         "pmid": pmid,
-        "title": text(article, ".//ArticleTitle").rstrip("."),
+        "title": sentence_case(text(article, ".//ArticleTitle").rstrip(".")),
         "authors": authors,
         "full_names": full_names,
         "journal": journal,
@@ -260,6 +260,25 @@ GREEK = {
 
 FUZZY_THRESHOLD = 0.70
 
+
+
+def sentence_case(title):
+    """Convert a paper title to sentence case, preserving acronyms
+    (GPCR, DNA), mixed-case terms (GPCRome, P2RY8), and Greek letters."""
+    def fix_word(match):
+        word = match.group(0)
+        letters = [c for c in word if c.isalpha()]
+        if len(letters) >= 1 and all(c.isupper() for c in letters) and (len(letters) >= 2 or len(word) == 1):
+            return word                      # acronym: GPCR, DNA, RNA
+        if any(c.isdigit() for c in word) and any(c.isupper() for c in word):
+            return word                      # P2RY8, 5-HT, etc.
+        if any(c.isupper() for c in word[1:]):
+            return word                      # mixed case: GPCRome, iScience
+        return word.lower()
+    out = re.sub(r"[A-Za-z0-9][A-Za-z0-9']*", fix_word, title.strip())
+    # Capitalize first letter and first letter after a colon
+    out = re.sub(r"(^|:\s+)([a-z])", lambda m: m.group(1) + m.group(2).upper(), out)
+    return out
 
 def normalize_title(title):
     """Collapse the differences that appear between a preprint and its paper.

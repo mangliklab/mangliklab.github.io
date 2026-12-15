@@ -1,5 +1,5 @@
 ---
-name: Functional modulation of transmembrane receptors
+name: Functional Modulation of Transmembrane Receptors
 index: 3
 image: /assets/images/modulation.png
 image_alt: Protein function modulation

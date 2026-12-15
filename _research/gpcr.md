@@ -1,5 +1,5 @@
 ---
-name: G protein-coupled and other 7TM receptors
+name: G Protein-Coupled and Other 7TM Receptors
 index: 1
 image: /assets/images/gpcr.png
 image_alt: GPCR ribbon diagram

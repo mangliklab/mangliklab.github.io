@@ -5,11 +5,11 @@ layout: single
 ---
 
 <style>
-.team-shell { background:#eef6f8; border:1px solid #d7edf0; border-radius:20px; color:#123047; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; font-size:.84em; padding:1.5em; }
-.team-shell a { color:#007a87; }
+.team-shell { background:#ffffff; border:none; border-radius:20px; color:#052049; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; font-size:.84em; padding:1.5em; }
+.team-shell a { color:#18427a; }
 .alumni-intro { line-height:1.55; margin-top:0; }
-.alumnus { background:rgba(255,255,255,.78); border:1px solid #d7edf0; border-radius:14px; margin:0 0 .8em; padding:.95em 1.1em; }
-.alumnus h2 { color:#123047; font-family:Georgia,"Times New Roman",serif; font-size:1.2em; margin:0 0 .3em; }
+.alumnus { background:rgba(255,255,255,.78); border:1px solid #d9e2ef; border-radius:14px; margin:0 0 .8em; padding:.95em 1.1em; }
+.alumnus h2 { color:#052049; font-family:Georgia,"Times New Roman",serif; font-size:1.2em; margin:0 0 .3em; }
 .alumnus p { line-height:1.5; margin:0; }
 </style>
 

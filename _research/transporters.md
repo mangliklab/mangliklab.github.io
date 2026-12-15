@@ -1,5 +1,5 @@
 ---
-name: Transmembrane transporters
+name: Transmembrane Transporters
 index: 2
 image: /assets/images/transporter.png
 image_alt: Transmembrane transporter

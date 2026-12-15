@@ -3,6 +3,7 @@
   Usage: {% include publication.html pub=pub %}
   Long author lists are shortened to the first three, the last author, and any
   lab members (authors in pub.lab_authors, shown in bold).
+  Layout: line 1 title, line 2 authors, line 3 journal, line 4 links.
 {%- endcomment -%}
 {%- assign pub = include.pub -%}
 {%- assign n = pub.authors | size -%}
@@ -34,7 +35,9 @@
     {%- else %}
     <em class="pub__journal">{{ pub.journal }}</em>
     {%- endif %}
-    {%- if pub.url and pub.url != "" %} <a href="{{ pub.url }}">PubMed</a>{% endif %}
+  </div>
+  <div class="pub__links">
+    {%- if pub.url and pub.url != "" %}<a href="{{ pub.url }}">PubMed</a>{% endif %}
     {%- if pub.pmcid and pub.pmcid != "" %} <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/{{ pub.pmcid }}/">Free full text</a>{% endif %}
     {%- if pub.preprint_doi and pub.preprint_doi != "" %} <a href="https://doi.org/{{ pub.preprint_doi }}">{{ pub.preprint_server | default: "Preprint" }}</a>{% endif %}
   </div>

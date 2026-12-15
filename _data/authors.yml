@@ -53,7 +53,8 @@ srinivasan-karthik:
 wang-huixia:
   name:     Huixia Wang, PhD
   bio:      Postdoctoral Scholar
-  fullbio:  "Huixia earned her PhD in the Wüthrich laboratory at the University of Chinese Academy of Sciences."
+  fullbio:  "Huixia earned her PhD in the Wüthrich laboratory through the joint program between the University of Chinese Academy of Sciences and ShanghaiTech University’s iHuman Institute. During her doctoral research, she used NMR spectroscopy, particularly 19F NMR, to study GPCR dynamics, including in membrane chemical modification (IMCM) lableing and in cell labeling.
+Huixia joined the Manglik Lab in July 2023, where she applies structural and biophysical methods to drug discovery for diseases involving G proteins. Her research uses NMR, cryo-electron microscopy, and X-ray crystallography to investigate disease-associated proteins, guide the screening of small-molecule candidates, and develop signaling assays to evaluate their effects. Her long-term goal is to help discover new therapeutic strategies for G protein-related diseases, including uveal melanoma."
   avatar:   /assets/images/wang-huixia.jpg
   member:   true
   current:  true

@@ -35,9 +35,9 @@ document.addEventListener("DOMContentLoaded", function () {
       "padding:0.45em 0",
       "min-width:230px",
       "background:#ffffff",
-      "border:1px solid #d7edf0",
+      "border:1px solid #d9e2ef",
       "border-radius:0 0 10px 10px",
-      "box-shadow:0 14px 30px rgba(18,48,71,0.18)",
+      "box-shadow:0 14px 30px rgba(5,32,73,0.18)",
       "font-size:0.9em"
     ].join(";");
 
@@ -47,14 +47,14 @@ document.addEventListener("DOMContentLoaded", function () {
       var a = document.createElement("a");
       a.href = link[1];
       a.textContent = link[0];
-      a.style.cssText = "display:block;padding:0.55em 1em;color:#123047;text-decoration:none;white-space:nowrap;";
+      a.style.cssText = "display:block;padding:0.55em 1em;color:#052049;text-decoration:none;white-space:nowrap;";
       a.addEventListener("mouseenter", function () {
-        a.style.background = "#eef6f8";
-        a.style.color = "#007a87";
+        a.style.background = "#f4f6fa";
+        a.style.color = "#8a6d14";
       });
       a.addEventListener("mouseleave", function () {
         a.style.background = "";
-        a.style.color = "#123047";
+        a.style.color = "#052049";
       });
       li.appendChild(a);
       menu.appendChild(li);
