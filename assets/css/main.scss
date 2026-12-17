@@ -421,3 +421,18 @@ a.pub__title:hover { color: #8a6d14; }
   text-decoration: underline;
 }
 .pub__pdbs a:hover { color: #8a6d14; }
+
+/* Full M logo replaces header text */
+.site-title, .site-subtitle { display: none !important; }
+.site-logo img { max-height: 4.5rem !important; width: auto !important; }
+
+/* Round icon before page titles and group headings */
+.page__title::before, {
+  content: "";
+  display: inline-block;
+  width: 1.6em; height: 1.6em;
+  margin-right: .35em;
+  vertical-align: middle;
+  background: url("/assets/images/favicon-512.png") center/contain no-repeat;
+  border-radius: 50%;
+}

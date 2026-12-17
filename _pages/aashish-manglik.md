@@ -11,7 +11,7 @@ layout: single
 .team-shell a { color:#18427a; overflow-wrap:anywhere; }
 .pi-profile { align-items:start; display:grid; gap:1.6em; grid-template-columns:minmax(220px,360px) 1fr; }
 .pi-profile img { aspect-ratio:1/1; border-radius:18px; box-shadow:0 12px 30px rgba(5,32,73,.16); object-fit:cover; object-position:center top; width:100%; }
-.pi-profile h2 { color:#052049; font-family:Georgia,"Times New Roman",serif; font-size:1.7em; line-height:1.15; margin:0 0 .3em; }
+.pi-profile h2 { color:#052049; font-family:Helvetica,Arial,sans-serif; font-size:1.7em; line-height:1.15; margin:0 0 .3em; }
 .pi-role { color:#8a6d14; font-weight:700; line-height:1.45; }
 .pi-bio { line-height:1.6; text-align:justify; }
 .pi-links { line-height:1.7; }

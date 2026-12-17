@@ -15,7 +15,7 @@
 # in the templates via {{ site.myvariable }}.
 title: "Manglik Lab"
 subtitle: "University of California, San Francisco"
-logo: "/assets/images/manglik-logo.png"
+logo: "/assets/images/manglik-logo-full.png"
 email: aashish.manglik@ucsf.edu
 description: Researching the molecular basis of transmembrane signaling and transport
 twitter_username: username

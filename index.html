@@ -3,53 +3,19 @@ layout: single
 ---
 
 <style>
-.home-top {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2em;
-  align-items: center;
-  margin-bottom: 1.5em;
-}
-.home-top img {
-  width: 100%;
-  max-height: 22em;
-  object-fit: contain;
-}
-.home-intro {
-  color: #243447;
-  font-family: Verdana, Geneva, sans-serif;
-  font-size: 0.84em;
-  line-height: 1.6;
-  text-align: justify;
-}
-.home-heading {
-  color: #052049;
-  font-family: Helvetica, Arial, sans-serif;
-  border-bottom: 2px solid #b9cfe8;
-  padding-bottom: 0.25em;
-  margin-top: 1.4em;
-}
-.home-areas {
-  font-family: Helvetica, Arial, sans-serif;
-  font-size: 0.5em;
-  line-height: 1.8;
-}
-.home-areas a {
-  color: #052049;
-  font-weight: 700;
-  text-decoration: none;
-}
-.home-areas a:hover { color: #c9a227; }
-@media (max-width: 700px) {
-  .home-top { grid-template-columns: 1fr; }
-}
+.home-top{display:grid;grid-template-columns:1fr 1fr;gap:2em;align-items:center;margin-bottom:1.5em}
+.home-top img{width:100%;max-height:22em;object-fit:contain}
+.home-intro{color:#243447;font-family:Verdana,Geneva,sans-serif;font-size:.84em;line-height:1.6;text-align:justify}
+.home-heading{color:#052049;font-family:Helvetica,Arial,sans-serif;border-bottom:2px solid #c9a227!important;padding-bottom:.1em;margin:1.4em 0 .5em;line-height:1.15}
+.home-areas{font-family:Helvetica,Arial,sans-serif;font-size:.9em;line-height:1.8;margin-top:0}
+.home-areas a{color:#052049;font-weight:700;text-decoration:none}
+.home-areas a:hover{color:#c9a227}
+@media(max-width:700px){.home-top{grid-template-columns:1fr}}
 </style>
 
 <div class="home-top">
   <img alt="Cartoon of membrane proteins" src="/assets/images/main.jpg">
-  <p class="home-intro">Research in the lab is focused on decoding the molecular basis of transmembrane signaling and transport.
-  The particular systems we study lie at the intersection of human health and protein science.
-  We utilize a broad range of methods in structural biology, protein biophysics, pharmacology, and protein engineering to understand how cells recognize and respond to their extracellular environment and maintain intracellular homeostasis.</p>
+  <p class="home-intro">Research in the lab is focused on decoding the molecular basis of transmembrane signaling and transport. The particular systems we study lie at the intersection of human health and protein science. We utilize a broad range of methods in structural biology, protein biophysics, pharmacology, and protein engineering to understand how cells recognize and respond to their extracellular environment and maintain intracellular homeostasis.</p>
 </div>
 
 <h2 class="home-heading">Research areas</h2>
@@ -60,9 +26,6 @@ layout: single
   <a href="{{ '/research/' | relative_url }}">Transporters</a>
 </p>
 
-{% comment %} The newest papers from _data/publications.json. {% endcomment %}
 <h2 class="home-heading">Latest papers</h2>
-
 {% for pub in site.data.publications limit: 5 %}{% include publication.html pub=pub %}{% endfor %}
-
 <p><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
